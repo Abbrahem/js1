@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Information Form</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Tell us about yourself!</h2>
+        
+        <form id="userForm">
+            <div class="form-group">
+                <label for="userName">User Name:</label>
+                <input type="text" id="userName" name="userName" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" min="1" max="120" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="hobby">Favorite Hobby:</label>
+                <input type="text" id="hobby" name="hobby" required>
+            </div>
+            
+            <button type="button" id="showMessageBtn">Show Message</button>
+        </form>
+        
+        <h1 id="personalizedMessage" class="message"></h1>
+    </div>
+    
+    <script src="index.js"></script>
+</body>
+</html>
